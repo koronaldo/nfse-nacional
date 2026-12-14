@@ -922,266 +922,8 @@ if (isset($this->std->infdps->serv->atvevento)) {
             );
         }
 
-        //Grupos de IBS/CBS
-//        if (isset($this->std->infdps->ibscbs)) {
-//            $ibscbs_inner = $this->dom->createElement('IBSCBS');
-//            $infdps_inner->appendChild($ibscbs_inner);
-//
-//            $this->dom->addChild(
-//                $ibscbs_inner,
-//                'finNFSe',
-//                $this->std->infdps->ibscbs->finnfse,
-//                true
-//            );
-//            $this->dom->addChild(
-//                $ibscbs_inner,
-//                'indFinal',
-//                $this->std->infdps->ibscbs->indfinal,
-//                true
-//            );
-//            $this->dom->addChild(
-//                $ibscbs_inner,
-//                'cIndOp',
-//                $this->std->infdps->ibscbs->cindop,
-//                true
-//            );
-//            if (isset($this->std->infdps->ibscbs->tpoper)) {
-//                $this->dom->addChild(
-//                    $ibscbs_inner,
-//                    'tpOper',
-//                    $this->std->infdps->ibscbs->tpoper
-//                );
-//            }
-//
-//            //TODO Fazer grupo gRefNFSe
-//
-//            if (isset($this->std->infdps->ibscbs->tpentegov)) {
-//                $this->dom->addChild(
-//                    $ibscbs_inner,
-//                    'tpEnteGov',
-//                    $this->std->infdps->ibscbs->tpentegov
-//                );
-//            }
-//            $this->dom->addChild(
-//                $ibscbs_inner,
-//                'indDest',
-//                $this->std->infdps->ibscbs->inddest,
-//                true
-//            );
-//            if (isset($this->std->infdps->ibscbs->dest)) {
-//                $ibscbs_dest_inner = $this->dom->createElement('dest');
-//                $ibscbs_inner->appendChild($ibscbs_dest_inner);
-//                if (isset($this->std->infdps->ibscbs->dest->cnpj)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'CNPJ',
-//                        $this->std->infdps->ibscbs->dest->cnpj,
-//                        true
-//                    );
-//                }
-//                if (isset($this->std->infdps->ibscbs->dest->cpf)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'CPF',
-//                        $this->std->infdps->ibscbs->dest->cpf,
-//                        true
-//                    );
-//                }
-//                if (isset($this->std->infdps->ibscbs->dest->nif)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'NIF',
-//                        $this->std->infdps->ibscbs->dest->nif,
-//                        true
-//                    );
-//                }
-//                if (isset($this->std->infdps->ibscbs->dest->cnaonif)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'cNaoNIF',
-//                        $this->std->infdps->ibscbs->dest->cnaonif,
-//                        true
-//                    );
-//                }
-//                $this->dom->addChild(
-//                    $ibscbs_dest_inner,
-//                    'xNome',
-//                    $this->std->infdps->ibscbs->dest->xnome,
-//                    true
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_dest_inner,
-//                    'fone',
-//                    $this->std->infdps->ibscbs->dest->fone
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_dest_inner,
-//                    'email',
-//                    $this->std->infdps->ibscbs->dest->email
-//                );
-//
-//                if (isset($this->std->infdps->ibscbs->dest->end)) {
-//                    $ibscbs_dest_end_inner = $this->dom->createElement('end');
-//                    $ibscbs_dest_inner->appendChild($ibscbs_dest_end_inner);
-//
-//                    if (isset($this->std->infdps->ibscbs->dest->end->endnac)) {
-//                        $ibscbs_endnac_inner = $this->dom->createElement('endNac');
-//                        $ibscbs_dest_end_inner->appendChild($ibscbs_endnac_inner);
-//                        $this->dom->addChild(
-//                            $ibscbs_endnac_inner,
-//                            'cMun',
-//                            $this->std->infdps->ibscbs->dest->end->endnac->cmun,
-//                            true
-//                        );
-//                        $this->dom->addChild(
-//                            $ibscbs_endnac_inner,
-//                            'CEP',
-//                            $this->std->infdps->ibscbs->dest->end->endnac->cep,
-//                            true
-//                        );
-//                    } elseif (isset($this->std->infdps->ibscbs->dest->end->endext)) {
-//                        $ibscbs_endext_inner = $this->dom->createElement('endExt');
-//                        $ibscbs_dest_end_inner->appendChild($ibscbs_endext_inner);
-//                        $this->dom->addChild(
-//                            $ibscbs_endext_inner,
-//                            'cPais',
-//                            $this->std->infdps->ibscbs->dest->end->endext->cpais,
-//                            true
-//                        );
-//                        $this->dom->addChild(
-//                            $ibscbs_endext_inner,
-//                            'cEndPost',
-//                            $this->std->infdps->ibscbs->dest->end->endext->cendpost,
-//                            true
-//                        );
-//                        $this->dom->addChild(
-//                            $ibscbs_endext_inner,
-//                            'xCidade',
-//                            $this->std->infdps->ibscbs->dest->end->endext->xcidade,
-//                            true
-//                        );
-//                        $this->dom->addChild(
-//                            $ibscbs_endext_inner,
-//                            'xEstProvReg',
-//                            $this->std->infdps->ibscbs->dest->end->endext->xestprovreg,
-//                            true
-//                        );
-//                    }
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_end_inner,
-//                        'xLgr',
-//                        $this->std->infdps->ibscbs->dest->end->xlgr,
-//                        true
-//                    );
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_end_inner,
-//                        'nro',
-//                        $this->std->infdps->ibscbs->dest->end->nro,
-//                        true
-//                    );
-//                    if (isset($this->std->infdps->ibscbs->dest->end->xcpl)) {
-//                        $this->dom->addChild(
-//                            $ibscbs_dest_end_inner,
-//                            'xCpl',
-//                            $this->std->infdps->ibscbs->dest->end->xcpl,
-//                        );
-//                    }
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_end_inner,
-//                        'xBairro',
-//                        $this->std->infdps->ibscbs->dest->end->xbairro,
-//                        true
-//                    );
-//                }
-//                if (isset($this->std->ibscbs->dest->fone)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'fone',
-//                        $this->std->ibscbs->dest->fone
-//                    );
-//                }
-//                if (isset($this->std->ibscbs->dest->email)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_dest_inner,
-//                        'email',
-//                        $this->std->ibscbs->dest->email
-//                    );
-//                }
-//            }
-//
-//            //TODO Fazer grupo imovel
-//
-//            if (isset($this->std->infdps->ibscbs->valores)) {
-//                $ibscbs_valores_inner = $this->dom->createElement('valores');
-//                $ibscbs_inner->appendChild($ibscbs_valores_inner);
-//
-//                $ibscbs_valores_trib_inner = $this->dom->createElement('trib');
-//                $ibscbs_valores_inner->appendChild($ibscbs_valores_trib_inner);
-//
-//                $ibscbs_valores_trib_gibscbs_inner = $this->dom->createElement('gIBSCBS');
-//                $ibscbs_valores_trib_inner->appendChild($ibscbs_valores_trib_gibscbs_inner);
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gibscbs_inner,
-//                    'CST',
-//                    $this->std->infdps->ibscbs->valores->trib->gibscbs->cst,
-//                    true
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gibscbs_inner,
-//                    'cClassTrib',
-//                    $this->std->infdps->ibscbs->valores->trib->gibscbs->cclasstrib,
-//                    true
-//                );
-//                if (isset($this->std->infdps->ibscbs->valores->trib->gibscbs->ccredpres)) {
-//                    $this->dom->addChild(
-//                        $ibscbs_valores_trib_gibscbs_inner,
-//                        'cCredPres',
-//                        $this->std->infdps->ibscbs->valores->trib->gibscbs->ccredpres
-//                    );
-//                }
-//
-//                $ibscbs_valores_trib_gtribregular_inner = $this->dom->createElement('gTribRegular');
-//                $ibscbs_valores_trib_inner->appendChild($ibscbs_valores_trib_gtribregular_inner);
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gtribregular_inner,
-//                    'CSTReg',
-//                    $this->std->infdps->ibscbs->valores->trib->gtribregular->cstreg,
-//                    true
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gtribregular_inner,
-//                    'cClassTribReg',
-//                    $this->std->infdps->ibscbs->valores->trib->gtribregular->cclasstribreg,
-//                    true
-//                );
-//
-//                $ibscbs_valores_trib_gdif_inner = $this->dom->createElement('gDif');
-//                $ibscbs_valores_trib_inner->appendChild($ibscbs_valores_trib_gdif_inner);
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gdif_inner,
-//                    'pDifUF',
-//                    $this->std->infdps->ibscbs->valores->trib->gdif->pdifuf,
-//                    true
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gdif_inner,
-//                    'pDifMun',
-//                    $this->std->infdps->ibscbs->valores->trib->gdif->pdifmun,
-//                    true
-//                );
-//                $this->dom->addChild(
-//                    $ibscbs_valores_trib_gdif_inner,
-//                    'pDifCBS',
-//                    $this->std->infdps->ibscbs->valores->trib->gdif->pdifcbs,
-//                    true
-//                );
-//
-//                //TODO Fazer grupo gReeRepRes
-//
-//
-//            }
-//
-//        }
+        //Grupo IBS/CBS - Reforma Tributária (NT SE/CGNFS-e nº 004/2025)
+        $this->renderIbsCbs($infdps_inner);
 
         $dps = $this->dom->createElement('DPS');
         $dps->setAttribute('versao', $this->std->version);
@@ -1292,6 +1034,303 @@ if (isset($this->std->infdps->serv->atvevento)) {
     }
 
     /**
+     * Grupo IBSCBS da DPS - Reforma Tributária do Consumo (IBS/CBS)
+     * Leiaute: TCRTCInfoIBSCBS (NT SE/CGNFS-e nº 004/2025, PL_NFSE_NT04_RTCv101)
+     *
+     * Estrutura esperada em $std->infDPS->IBSCBS (nomes sem distinção de maiúsculas):
+     *  finNFSe, indFinal?, cIndOp, tpOper?, gRefNFSe->refNFSe (string|array)?, tpEnteGov?, indDest,
+     *  dest? { CNPJ|CPF|NIF|cNaoNIF, xNome, end?, fone?, email? },
+     *  imovel? { inscImobFisc?, cCIB | end { CEP|endExt, xLgr, nro, xCpl?, xBairro } },
+     *  valores {
+     *      gReeRepRes? { documentos (stdClass|array) },
+     *      trib { gIBSCBS { CST, cClassTrib, cCredPres?, gTribRegular?, gDif? } }
+     *  }
+     *
+     * Na DPS são informados apenas os códigos (CST/cClassTrib etc.); a base de cálculo,
+     * alíquotas e valores de IBS/CBS são calculados pela Sefin Nacional e retornados na NFS-e.
+     *
+     * @param \DOMElement $infdps_inner
+     * @return void
+     */
+    protected function renderIbsCbs($infdps_inner)
+    {
+        if (!isset($this->std->infdps->ibscbs)) {
+            return;
+        }
+        $std = $this->std->infdps->ibscbs;
+
+        $ibscbs_inner = $this->dom->createElement('IBSCBS');
+        $infdps_inner->appendChild($ibscbs_inner);
+
+        $this->dom->addChild(
+            $ibscbs_inner,
+            'finNFSe',
+            isset($std->finnfse) ? $std->finnfse : '0',
+            true
+        );
+        $this->dom->addChild($ibscbs_inner, 'indFinal', self::prop($std, 'indfinal'));
+        $this->dom->addChild($ibscbs_inner, 'cIndOp', self::prop($std, 'cindop'), true);
+        $this->dom->addChild($ibscbs_inner, 'tpOper', self::prop($std, 'tpoper'));
+
+        if (isset($std->grefnfse)) {
+            $refs = isset($std->grefnfse->refnfse) ? self::toList($std->grefnfse->refnfse) : [];
+            if (!empty($refs)) {
+                $grefnfse_inner = $this->dom->createElement('gRefNFSe');
+                $ibscbs_inner->appendChild($grefnfse_inner);
+                foreach ($refs as $ref) {
+                    $this->dom->addChild($grefnfse_inner, 'refNFSe', $ref, true);
+                }
+            }
+        }
+
+        $this->dom->addChild($ibscbs_inner, 'tpEnteGov', self::prop($std, 'tpentegov'));
+        $this->dom->addChild($ibscbs_inner, 'indDest', self::prop($std, 'inddest'), true);
+
+        if (isset($std->dest)) {
+            $dest_inner = $this->dom->createElement('dest');
+            $ibscbs_inner->appendChild($dest_inner);
+            $this->renderIbsCbsIdentificacao($dest_inner, $std->dest);
+            if (isset($std->dest->end)) {
+                $this->renderIbsCbsEndereco($dest_inner, $std->dest->end);
+            }
+            $this->dom->addChild($dest_inner, 'fone', self::prop($std->dest, 'fone'));
+            $this->dom->addChild($dest_inner, 'email', self::prop($std->dest, 'email'));
+        }
+
+        if (isset($std->imovel)) {
+            $imovel_inner = $this->dom->createElement('imovel');
+            $ibscbs_inner->appendChild($imovel_inner);
+            $this->dom->addChild($imovel_inner, 'inscImobFisc', self::prop($std->imovel, 'inscimobfisc'));
+            if (isset($std->imovel->ccib)) {
+                $this->dom->addChild($imovel_inner, 'cCIB', $std->imovel->ccib, true);
+            } elseif (isset($std->imovel->end)) {
+                $this->renderIbsCbsEnderecoObra($imovel_inner, $std->imovel->end);
+            }
+        }
+
+        $valores = isset($std->valores) ? $std->valores : new stdClass();
+        $valores_inner = $this->dom->createElement('valores');
+        $ibscbs_inner->appendChild($valores_inner);
+
+        if (isset($valores->greerepres)) {
+            $docs = isset($valores->greerepres->documentos)
+                ? self::toList($valores->greerepres->documentos)
+                : [];
+            if (!empty($docs)) {
+                $greerepres_inner = $this->dom->createElement('gReeRepRes');
+                $valores_inner->appendChild($greerepres_inner);
+                foreach ($docs as $doc) {
+                    $this->renderIbsCbsDocumento($greerepres_inner, $doc);
+                }
+            }
+        }
+
+        $trib_inner = $this->dom->createElement('trib');
+        $valores_inner->appendChild($trib_inner);
+
+        $gibscbs = isset($valores->trib->gibscbs) ? $valores->trib->gibscbs : new stdClass();
+        $gibscbs_inner = $this->dom->createElement('gIBSCBS');
+        $trib_inner->appendChild($gibscbs_inner);
+
+        $this->dom->addChild($gibscbs_inner, 'CST', self::prop($gibscbs, 'cst'), true);
+        $this->dom->addChild($gibscbs_inner, 'cClassTrib', self::prop($gibscbs, 'cclasstrib'), true);
+        $this->dom->addChild($gibscbs_inner, 'cCredPres', self::prop($gibscbs, 'ccredpres'));
+
+        if (isset($gibscbs->gtribregular)) {
+            $gtribregular_inner = $this->dom->createElement('gTribRegular');
+            $gibscbs_inner->appendChild($gtribregular_inner);
+            $this->dom->addChild(
+                $gtribregular_inner,
+                'CSTReg',
+                self::prop($gibscbs->gtribregular, 'cstreg'),
+                true
+            );
+            $this->dom->addChild(
+                $gtribregular_inner,
+                'cClassTribReg',
+                self::prop($gibscbs->gtribregular, 'cclasstribreg'),
+                true
+            );
+        }
+
+        if (isset($gibscbs->gdif)) {
+            $gdif_inner = $this->dom->createElement('gDif');
+            $gibscbs_inner->appendChild($gdif_inner);
+            $this->dom->addChild($gdif_inner, 'pDifUF', self::prop($gibscbs->gdif, 'pdifuf'), true);
+            $this->dom->addChild($gdif_inner, 'pDifMun', self::prop($gibscbs->gdif, 'pdifmun'), true);
+            $this->dom->addChild($gdif_inner, 'pDifCBS', self::prop($gibscbs->gdif, 'pdifcbs'), true);
+        }
+    }
+
+    /**
+     * Identificação (CNPJ|CPF|NIF|cNaoNIF) + xNome
+     * Usado em IBSCBS/dest e IBSCBS/valores/gReeRepRes/documentos/fornec
+     *
+     * @param \DOMElement $parent
+     * @param stdClass $std
+     * @return void
+     */
+    private function renderIbsCbsIdentificacao($parent, $std)
+    {
+        if (isset($std->cnpj)) {
+            $this->dom->addChild($parent, 'CNPJ', $std->cnpj, true);
+        } elseif (isset($std->cpf)) {
+            $this->dom->addChild($parent, 'CPF', $std->cpf, true);
+        } elseif (isset($std->nif)) {
+            $this->dom->addChild($parent, 'NIF', $std->nif, true);
+        } else {
+            $this->dom->addChild($parent, 'cNaoNIF', self::prop($std, 'cnaonif'), true);
+        }
+        $this->dom->addChild($parent, 'xNome', self::prop($std, 'xnome'), true);
+    }
+
+    /**
+     * Endereço TCEndereco (endNac|endExt, xLgr, nro, xCpl, xBairro)
+     *
+     * @param \DOMElement $parent
+     * @param stdClass $std
+     * @return void
+     */
+    private function renderIbsCbsEndereco($parent, $std)
+    {
+        $end_inner = $this->dom->createElement('end');
+        $parent->appendChild($end_inner);
+        if (isset($std->endext)) {
+            $endext_inner = $this->dom->createElement('endExt');
+            $end_inner->appendChild($endext_inner);
+            $this->dom->addChild($endext_inner, 'cPais', self::prop($std->endext, 'cpais'), true);
+            $this->dom->addChild($endext_inner, 'cEndPost', self::prop($std->endext, 'cendpost'), true);
+            $this->dom->addChild($endext_inner, 'xCidade', self::prop($std->endext, 'xcidade'), true);
+            $this->dom->addChild($endext_inner, 'xEstProvReg', self::prop($std->endext, 'xestprovreg'), true);
+        } else {
+            $endnac = isset($std->endnac) ? $std->endnac : new stdClass();
+            $endnac_inner = $this->dom->createElement('endNac');
+            $end_inner->appendChild($endnac_inner);
+            $this->dom->addChild($endnac_inner, 'cMun', self::prop($endnac, 'cmun'), true);
+            $this->dom->addChild($endnac_inner, 'CEP', self::prop($endnac, 'cep'), true);
+        }
+        $this->renderIbsCbsLogradouro($end_inner, $std);
+    }
+
+    /**
+     * Endereço TCEnderObraEvento (CEP|endExt, xLgr, nro, xCpl, xBairro)
+     *
+     * @param \DOMElement $parent
+     * @param stdClass $std
+     * @return void
+     */
+    private function renderIbsCbsEnderecoObra($parent, $std)
+    {
+        $end_inner = $this->dom->createElement('end');
+        $parent->appendChild($end_inner);
+        if (isset($std->endext)) {
+            $endext_inner = $this->dom->createElement('endExt');
+            $end_inner->appendChild($endext_inner);
+            $this->dom->addChild($endext_inner, 'cEndPost', self::prop($std->endext, 'cendpost'), true);
+            $this->dom->addChild($endext_inner, 'xCidade', self::prop($std->endext, 'xcidade'), true);
+            $this->dom->addChild($endext_inner, 'xEstProvReg', self::prop($std->endext, 'xestprovreg'), true);
+        } else {
+            $this->dom->addChild($end_inner, 'CEP', self::prop($std, 'cep'), true);
+        }
+        $this->renderIbsCbsLogradouro($end_inner, $std);
+    }
+
+    /**
+     * @param \DOMElement $end_inner
+     * @param stdClass $std
+     * @return void
+     */
+    private function renderIbsCbsLogradouro($end_inner, $std)
+    {
+        $this->dom->addChild($end_inner, 'xLgr', self::prop($std, 'xlgr'), true);
+        $this->dom->addChild($end_inner, 'nro', self::prop($std, 'nro'), true);
+        $this->dom->addChild($end_inner, 'xCpl', self::prop($std, 'xcpl'));
+        $this->dom->addChild($end_inner, 'xBairro', self::prop($std, 'xbairro'), true);
+    }
+
+    /**
+     * Documento de reembolso, repasse ou ressarcimento (TCRTCListaDoc)
+     *
+     * @param \DOMElement $parent
+     * @param stdClass $doc
+     * @return void
+     */
+    private function renderIbsCbsDocumento($parent, $doc)
+    {
+        $doc_inner = $this->dom->createElement('documentos');
+        $parent->appendChild($doc_inner);
+
+        if (isset($doc->dfenacional)) {
+            $dfe_inner = $this->dom->createElement('dFeNacional');
+            $doc_inner->appendChild($dfe_inner);
+            $this->dom->addChild($dfe_inner, 'tipoChaveDFe', self::prop($doc->dfenacional, 'tipochavedfe'), true);
+            $this->dom->addChild($dfe_inner, 'xTipoChaveDFe', self::prop($doc->dfenacional, 'xtipochavedfe'));
+            $this->dom->addChild($dfe_inner, 'chaveDFe', self::prop($doc->dfenacional, 'chavedfe'), true);
+        } elseif (isset($doc->docfiscaloutro)) {
+            $fiscal_inner = $this->dom->createElement('docFiscalOutro');
+            $doc_inner->appendChild($fiscal_inner);
+            $this->dom->addChild(
+                $fiscal_inner,
+                'cMunDocFiscal',
+                self::prop($doc->docfiscaloutro, 'cmundocfiscal'),
+                true
+            );
+            $this->dom->addChild($fiscal_inner, 'nDocFiscal', self::prop($doc->docfiscaloutro, 'ndocfiscal'), true);
+            $this->dom->addChild($fiscal_inner, 'xDocFiscal', self::prop($doc->docfiscaloutro, 'xdocfiscal'), true);
+        } else {
+            $outro = isset($doc->docoutro) ? $doc->docoutro : new stdClass();
+            $outro_inner = $this->dom->createElement('docOutro');
+            $doc_inner->appendChild($outro_inner);
+            $this->dom->addChild($outro_inner, 'nDoc', self::prop($outro, 'ndoc'), true);
+            $this->dom->addChild($outro_inner, 'xDoc', self::prop($outro, 'xdoc'), true);
+        }
+
+        if (isset($doc->fornec)) {
+            $fornec_inner = $this->dom->createElement('fornec');
+            $doc_inner->appendChild($fornec_inner);
+            $this->renderIbsCbsIdentificacao($fornec_inner, $doc->fornec);
+        }
+
+        $this->dom->addChild($doc_inner, 'dtEmiDoc', self::prop($doc, 'dtemidoc'), true);
+        $this->dom->addChild($doc_inner, 'dtCompDoc', self::prop($doc, 'dtcompdoc'), true);
+        $this->dom->addChild($doc_inner, 'tpReeRepRes', self::prop($doc, 'tpreerepres'), true);
+        $this->dom->addChild($doc_inner, 'xTpReeRepRes', self::prop($doc, 'xtpreerepres'));
+        $this->dom->addChild($doc_inner, 'vlrReeRepRes', self::prop($doc, 'vlrreerepres'), true);
+    }
+
+    /**
+     * Retorna a propriedade do objeto ou null se não existir
+     *
+     * @param mixed $std
+     * @param string $name
+     * @return mixed|null
+     */
+    private static function prop($std, $name)
+    {
+        if (is_object($std) && isset($std->{$name})) {
+            return $std->{$name};
+        }
+        return null;
+    }
+
+    /**
+     * Normaliza um valor (único ou array) para array
+     *
+     * @param mixed $value
+     * @return array
+     */
+    private static function toList($value)
+    {
+        if ($value === null) {
+            return [];
+        }
+        if (is_array($value)) {
+            return array_values($value);
+        }
+        return [$value];
+    }
+
+    /**
      * Mudar todas proprioedades da stdClass para minúsculas
      * @param stdClass $data
      * @return stdClass
@@ -1303,6 +1342,12 @@ if (isset($this->std->infdps->serv->atvevento)) {
         foreach ($properties as $key => $value) {
             if ($value instanceof stdClass) {
                 $value = self::propertiesToLower($value);
+            } elseif (is_array($value)) {
+                foreach ($value as $i => $item) {
+                    if ($item instanceof stdClass) {
+                        $value[$i] = self::propertiesToLower($item);
+                    }
+                }
             }
             $newkey = strtolower($key);
             $clone->{$newkey} = $value;

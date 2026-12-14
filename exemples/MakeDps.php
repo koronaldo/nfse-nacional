@@ -132,6 +132,30 @@ try {
     $std->infDPS->valores->trib->totTrib = new stdClass();
     $std->infDPS->valores->trib->totTrib->indTotTrib = 0;
 
+//    Grupo IBS/CBS - Reforma Tributária (NT SE/CGNFS-e nº 004/2025 e 007/2026, leiaute v1.01)
+//    Na DPS informa-se apenas a classificação; base, alíquotas e valores de IBS/CBS são calculados pela Sefin Nacional.
+//    $std->infDPS->IBSCBS = new stdClass();
+//    $std->infDPS->IBSCBS->finNFSe = 0; // Finalidade: 0 - NFS-e regular
+//    $std->infDPS->IBSCBS->indFinal = 0; // Consumidor final: 0 - Não; 1 - Sim (opcional)
+//    $std->infDPS->IBSCBS->cIndOp = '030101'; // Código indicador da operação (Anexo VII - IndOp_IBSCBS)
+//    //$std->infDPS->IBSCBS->tpOper = 1; // Tipo de operação com entes governamentais ou outros serviços (opcional)
+//    //$std->infDPS->IBSCBS->gRefNFSe = new stdClass();
+//    //$std->infDPS->IBSCBS->gRefNFSe->refNFSe = ['chave NFS-e 1', 'chave NFS-e 2']; // string ou array (até 99)
+//    //$std->infDPS->IBSCBS->tpEnteGov = 1; // Tipo de ente governamental (opcional)
+//    $std->infDPS->IBSCBS->indDest = 0; // 0 - Destinatário é o próprio tomador; 1 - Destinatário informado em "dest"
+//    //$std->infDPS->IBSCBS->dest = new stdClass(); // mesma estrutura do tomador: CNPJ|CPF|NIF|cNaoNIF, xNome, end, fone, email
+//    //$std->infDPS->IBSCBS->imovel = new stdClass(); // inscImobFisc, cCIB ou end (CEP|endExt, xLgr, nro, xCpl, xBairro)
+//    $std->infDPS->IBSCBS->valores = new stdClass();
+//    //$std->infDPS->IBSCBS->valores->gReeRepRes = new stdClass();
+//    //$std->infDPS->IBSCBS->valores->gReeRepRes->documentos = [ $doc1, $doc2 ]; // stdClass ou array (até 1000)
+//    $std->infDPS->IBSCBS->valores->trib = new stdClass();
+//    $std->infDPS->IBSCBS->valores->trib->gIBSCBS = new stdClass();
+//    $std->infDPS->IBSCBS->valores->trib->gIBSCBS->CST = '000'; // Código de Situação Tributária do IBS/CBS
+//    $std->infDPS->IBSCBS->valores->trib->gIBSCBS->cClassTrib = '000001'; // Código de Classificação Tributária do IBS/CBS
+//    //$std->infDPS->IBSCBS->valores->trib->gIBSCBS->cCredPres = '01'; // Crédito presumido (opcional)
+//    //$std->infDPS->IBSCBS->valores->trib->gIBSCBS->gTribRegular = new stdClass(); // CSTReg, cClassTribReg
+//    //$std->infDPS->IBSCBS->valores->trib->gIBSCBS->gDif = new stdClass(); // pDifUF, pDifMun, pDifCBS
+
     $dps = new \Hadder\NfseNacional\Dps($std);
     $response = $tools->enviaDps($dps->render());
     //    $response = [

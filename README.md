@@ -23,8 +23,16 @@ composer require hadder/nfse-nacional
 - enviaDps
 - cancelaNfse
 
+### IBS/CBS (Reforma Tributária)
+A DPS suporta o grupo `IBSCBS` do leiaute v1.01 (NT SE/CGNFS-e nº 004/2025 e 007/2026), conforme os esquemas
+XSD oficiais `esquemas-xsd-v1.01-20260209` em `storage/schemes`: `finNFSe`, `indFinal`, `cIndOp`, `tpOper`, `gRefNFSe`,
+`tpEnteGov`, `indDest`, `dest`, `imovel`, `valores/gReeRepRes` e `valores/trib/gIBSCBS` (`CST`, `cClassTrib`,
+`cCredPres`, `gTribRegular`, `gDif`). Veja o exemplo em `exemples/MakeDps.php`.
+
+O leiaute v1.02 (NT 009, endpoint `/v2`) ainda não é suportado.
+
 ## Requerimentos
-- PHP 8.2+
+- PHP 7.3+ (branch `php7`) ou PHP 8.2+
 - ext-zlib
 - ext-openssl
 - ext-dom
